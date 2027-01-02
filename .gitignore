@@ -1,0 +1,8 @@
+build/
+.godot/
+android/build/
+android/.gradle/
+assets/kenney/downloads/
+*.apk
+*.keystore
+*.uid
